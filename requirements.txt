@@ -1,0 +1,6 @@
+pandas
+requests
+pyarrow
+sqlalchemy
+pytest
+python-dotenv
